@@ -1,0 +1,41 @@
+/* Hero background image */
+.hero img[alt="Coding Background"] {
+  z-index: 0;
+  filter: brightness(0.75);
+}
+
+/* Hero content above background */
+.hero .hero-content {
+  z-index: 10;
+  position: relative;
+}
+
+/* Swiper sizing */
+.swiper {
+  width: 100%;
+  padding-bottom: 40px;
+}
+.swiper-slide {
+  width: auto;
+  max-width: 350px;
+  text-align: center;
+}
+
+/* Skill bars */
+
+@keyframes grow90 { to { width: 90%; } }
+@keyframes grow85 { to { width: 85%; } }
+@keyframes grow80 { to { width: 80%; } }
+@keyframes grow70 { to { width: 70%; } }
+
+.animate-grow90 { animation: grow90 1.5s ease-in-out forwards; }
+.animate-grow85 { animation: grow85 1.5s ease-in-out forwards; }
+.animate-grow80 { animation: grow80 1.5s ease-in-out forwards; }
+.animate-grow70 { animation: grow70 1.5s ease-in-out forwards; }
+
+
+/* Footer */
+footer {
+  background-color: #000;
+  color: #fff;
+}
